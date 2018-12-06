@@ -19,7 +19,7 @@ We need to have an open mindset
 * to learn the computer language for deeper understanding
 * to create tools instead of relying on the commercial tools itself to sustain tasks and data accessibility
 
-We need to share and work collaborate
+We need to share and work collaboratively
 * to have develop use cases for quick demonstration and understanding
 * to create the community of practice for interoperation ability
 * to create open source sharing platform for continuous improvement, sandbox for learning environment
